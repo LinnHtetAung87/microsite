@@ -1,6 +1,5 @@
 import React from 'react';
 import styled from 'styled-components';
-import logo from '../assets/logo.svg'; // Adjust the path as needed
 
 const HeaderContainer = styled.header`
   position: fixed;
@@ -27,18 +26,6 @@ const Navigation = styled.nav`
       color: ${({ theme }) => theme.colors.primary};
     }
   }
-`;
-
-const ColorOverlay = styled.div`
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: ${({ theme }) => theme.colors.primary};
-  opacity: 0.5;
-  mix-blend-mode: multiply;
-  z-index: 1;
 `;
 
 const Header = () => (

@@ -96,13 +96,6 @@ const Overlay = styled.div`
   z-index: 2;
 `;
 
-const Logo = styled.img`
-  height: 100%;
-  width: auto;
-  display: block;
-  filter: invert(1) brightness(2);
-`;
-
 const Text = styled.h1`
   color: ${({ theme }) => theme.colors.text};
   font-size: 3rem;

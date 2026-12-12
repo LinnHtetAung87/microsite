@@ -26,24 +26,6 @@ const fadeOut = keyframes`
   }
 `;
 
-const slideIn = keyframes`
-  from {
-    transform: translateX(100%);
-  }
-  to {
-    transform: translateX(0);
-  }
-`;
-
-const slideOut = keyframes`
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-100%);
-  }
-`;
-
 const fadeInBackground = keyframes`
   from {
     opacity: 0;
@@ -137,16 +119,6 @@ const Navigation = styled.nav`
       color: ${({ theme }) => theme.colors.secondary};
     }
   }
-`;
-
-const Overlay = styled.div`
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 2;
 `;
 
 const OverlayText = styled.h2`
@@ -274,23 +246,6 @@ const Text = styled.h1`
   
   &:hover {
     color: ${({ theme }) => theme.colors.secondary}; /* Change text color on hover */
-  }
-`;
-
-const DiscoverMoreLink = styled.a<{ show: boolean }>`
-  position: absolute;
-  bottom: 20px;
-  color: ${({ theme }) => theme.colors.primary};
-  text-decoration: none;
-  font-size: 1.2rem;
-  z-index: 2;
-  display: ${({ show }) => (show ? 'block' : 'none')};
-  animation: ${fadeIn} 1.5s ease-in-out;
-  transition: transform 0.3s;
-
-  &:hover {
-    color: ${({ theme }) => theme.colors.secondary};
-    transform: translateY(-5px); /* Add a small upward motion on hover */
   }
 `;
 
