@@ -179,7 +179,7 @@ interface SlideoneProps {
 const Slideone: React.FC<SlideoneProps> = ({ onArrowClick, onIndicatorClick, currentSlide }) => (
   <SlideContainer>
     <VideoBackground autoPlay loop muted>
-      <source src="http://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
       Your browser does not support the video tag.
     </VideoBackground>
     <Overlay />
